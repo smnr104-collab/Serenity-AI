@@ -1,0 +1,7 @@
+{
+  "name": "SerenityAI",
+  "description": "Your personalized mental wellness companion powered by advanced AI for emotional support and mindfulness.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
